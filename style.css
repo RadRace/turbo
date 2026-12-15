@@ -3,7 +3,10 @@
     background-color: rgba(0, 0, 21, 1);
     
 }
-
+hr{
+    border-top: 1px solid blue;
+    border-bottom: 1px solid green;
+}
 /*Extra Large screens - Extra large desktops*/
 .header{
     
