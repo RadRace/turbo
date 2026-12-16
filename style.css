@@ -232,3 +232,7 @@ a {color:inherit}
 body{
     background-image: url("https://github.com/RadRace/turbo/blob/main/20261214203805_1.jpg");
 }
+
+.bottom {position:fixed;width:100%;z-index:1}
+
+.bottom {top:100%}
